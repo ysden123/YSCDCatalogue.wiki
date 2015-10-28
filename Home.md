@@ -7,3 +7,5 @@ YSCDCatalogue intended for managing CD disks.
 * build tree-formatted catalogue of CD disks
 * edit/update catalogue
 * search folders or files by part of name
+
+### [Screen shots](https://github.com/ysden123/YSCDCatalogue/wiki/Screen-Shots)
